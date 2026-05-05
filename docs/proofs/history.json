@@ -1,0 +1,30 @@
+{
+  "stage": 324,
+  "title": "Multi-Signed Public Verification Page",
+  "proof_status": "multi-signed public verification",
+  "issuer": "Motohiro Suzuki",
+  "signature_model": "multi-signature",
+  "signature_method": "GPG detached signatures",
+  "hardware_key": "YubiKey",
+  "required_signatures": 1,
+  "available_signatures": [
+    {
+      "signer": "Motohiro Suzuki",
+      "signature_file": "signatures/history.motohiro.asc",
+      "public_key": "public-key.asc",
+      "key_protection": "YubiKey"
+    }
+  ],
+  "what_this_proves": [
+    "The audit history exists.",
+    "The audit history has not been tampered with.",
+    "The audit history is signed by an identifiable issuer.",
+    "The verification method is public and reproducible.",
+    "The public page explains how third parties can verify the proof."
+  ],
+  "stage323_to_stage324": {
+    "stage323": "issuer-backed audit history",
+    "stage324": "multi-signature-ready public verification page"
+  },
+  "summary": "Stage324 upgrades Stage323 by preparing multi-signature verification."
+}

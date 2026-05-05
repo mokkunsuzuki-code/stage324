@@ -1,0 +1,21 @@
+# secrets / private / core
+core/
+keys/
+*.pem
+*.key
+*.p12
+*.pfx
+*.asc.secret
+.env
+.env.*
+.DS_Store
+
+# local env
+.venv/
+venv/
+__pycache__/
+*.pyc
+app.py
+verify_chain.py
+templates/
+static/
